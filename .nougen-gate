@@ -1,2 +1,2 @@
-# compile-check every runtime Python file in the repo (no pytest suite exists yet)
-python3 -m py_compile services/cli.py deploy.py reasoning_engine_deploy.py test_cors.py gemini_agent/*.py scripts/*.py
+# compile-check every Python file in the repo except example diff fixtures
+python3 -m compileall -q -x '/examples/' .
